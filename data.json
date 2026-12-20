@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026",
+ "updated": "Dec 19, 2026, 10:55 PM",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -33,7 +33,6 @@
    "deadline": "",
    "score": 70,
    "missing": [
-    "thermal",
     "modal",
     "mechatronics",
     "precision",
@@ -81,7 +80,6 @@
    "missing": [
     "troubleshooting",
     "hardware design",
-    "multiphysics",
     "design optimization",
     "cost reduction",
     "high voltage"
@@ -98,14 +96,9 @@
    "category": "Materials R&D / Lab",
    "url": "https://jobs.lever.co/cfsenergy/da8cc185-70d0-4a8e-b484-9866c71b593e",
    "deadline": "",
-   "score": 48,
+   "score": 71,
    "missing": [
-    "FTIR",
-    "optical",
-    "SEM",
-    "polishing",
     "metallurgy",
-    "microscopy",
     "furnace",
     "image",
     "grain size",
@@ -124,10 +117,9 @@
    "category": "Medical robotics / Design",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000147091674-mechanical-engineering-intern?oga=true",
    "deadline": "",
-   "score": 68,
+   "score": 72,
    "missing": [
     "injection molding",
-    "electromechanical",
     "mechatronics",
     "test fixtures",
     "medical device",
@@ -186,12 +178,9 @@
    "category": "Robotics / Hands-on",
    "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
    "deadline": "",
-   "score": 88,
+   "score": 97,
    "missing": [
-    "robot",
-    "electromechanical",
-    "sensors",
-    "actuators"
+    "robot"
    ],
    "status": "tailored",
    "notes": "Best fit so far: hands-on and asks for Formula SAE. Lever form, no account needed.",
@@ -205,16 +194,13 @@
    "category": "Automotive / Validation",
    "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
    "deadline": "",
-   "score": 47,
+   "score": 63,
    "missing": [
     "failures",
     "diagnostic",
     "quality",
     "reliability",
     "supplier",
-    "multimeter",
-    "oscilloscope",
-    "DFMEA",
     "APQP",
     "PPAP"
    ],
@@ -228,22 +214,26 @@
    "n": 1,
    "question": "Have you used any of these? Answer yes/no for each.",
    "context": "Siemens NX or Creo; injection-molded parts; oscilloscope/multimeter; SEM, FTIR, microscopy or polishing; DFMEA; sensors, motors or actuators; working with suppliers.",
-   "state": "open"
+   "state": "closed",
+   "answer": "No NX/Creo or injection molding; yes to oscilloscope/multimeter, SEM/FTIR/microscopy/polishing, sensors/motors/actuators; partly DFMEA. Added to resumes."
   },
   {
    "n": 2,
    "question": "Should I submit as soon as a resume is ready, or show you each batch first?",
-   "state": "open"
+   "state": "closed",
+   "answer": "Submit them if they look good."
   },
   {
    "n": 3,
    "question": "When did you do the two class projects, and are the course labels right?",
-   "state": "open"
+   "state": "closed",
+   "answer": "Fall; MECH 151 (FEA) and MECH 258 (ML)."
   },
   {
    "n": 4,
    "question": "What's your LinkedIn URL?",
-   "state": "open"
+   "state": "closed",
+   "answer": "Added to resumes."
   }
  ]
 }
