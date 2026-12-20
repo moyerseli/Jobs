@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 11:14 PM",
+ "updated": "Dec 19, 2026, 11:16 PM",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -182,9 +182,9 @@
    "missing": [
     "robot"
    ],
-   "status": "tailored",
-   "notes": "Best fit so far: hands-on and asks for Formula SAE. Lever form, no account needed.",
-   "appliedAt": null
+   "status": "applied",
+   "notes": "Applied Dec 19 with the tailored resume.",
+   "appliedAt": "2026-12-19"
   },
   {
    "company": "Zoox",
