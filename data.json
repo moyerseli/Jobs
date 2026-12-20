@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 11:16 PM",
+ "updated": "Dec 19, 2026, 11:30 PM",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -207,6 +207,119 @@
    "status": "tailored",
    "notes": "Reach: leans electrical validation. Resume v2 leads with your Python sensor-data ML project. Lever form, no account needed.",
    "appliedAt": null
+  },
+  {
+   "company": "Pacific Fusion",
+   "title": "Summer 2027 Mechanical Engineering, Precision Positioning and Alignment Internship",
+   "location": "San Leandro, CA",
+   "tier": "Startup",
+   "category": "Fusion / Precision design",
+   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009",
+   "deadline": "",
+   "score": 73,
+   "missing": [
+    "precision",
+    "alignment",
+    "metrology",
+    "requirements",
+    "rapid prototyping",
+    "optics",
+    "vibrations",
+    "robotics"
+   ],
+   "status": "tailored",
+   "notes": "Fusion startup, very strong fit: asks for hand calcs + FEA, GD&T, DFM/DFA, SolidWorks, machining, Python/MATLAB. Local (San Leandro). Greenhouse, no account."
+  },
+  {
+   "company": "Lightmatter",
+   "title": "Packaging Mechanical Design Internship - Summer 2027",
+   "location": "Mountain View, CA",
+   "tier": "Startup",
+   "category": "Photonics / Design automation",
+   "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5479684008",
+   "deadline": "",
+   "score": 67,
+   "missing": [
+    "manufacturing processes",
+    "strength of materials",
+    "data processing",
+    "Creo",
+    "precision",
+    "microelectronics",
+    "packaging",
+    "optical"
+   ],
+   "status": "tailored",
+   "notes": "Photonics chip startup. Mixes GD&T drawings with Python automation and ML, which matches your combo. $43-47/hr. Greenhouse, no account."
+  },
+  {
+   "company": "Peak Energy",
+   "title": "Mechanical Design Intern (Summer 2027)",
+   "location": "Burlingame, CA",
+   "tier": "Startup",
+   "category": "Energy storage / Hands-on design",
+   "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5317339007",
+   "deadline": "",
+   "score": 61,
+   "missing": [
+    "assembly",
+    "plastic",
+    "high current",
+    "harness",
+    "mass production",
+    "electrical",
+    "CFD",
+    "Siemens NX",
+    "CATIA"
+   ],
+   "status": "tailored",
+   "notes": "Sodium-ion battery startup. Battery module design, sheet metal, prototyping; your FSAE accumulator work fits. $35/hr. Greenhouse, no account."
+  },
+  {
+   "company": "Muon Space",
+   "title": "Environmental Test Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "tier": "Startup",
+   "category": "Spacecraft / Test",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256286007",
+   "deadline": "",
+   "score": 56,
+   "missing": [
+    "environmental testing",
+    "vibration",
+    "qualification",
+    "troubleshooting",
+    "data acquisition",
+    "automation",
+    "scripting",
+    "reports",
+    "first-principles",
+    "hardware",
+    "LabVIEW",
+    "strain gauge"
+   ],
+   "status": "tailored",
+   "notes": "Satellite startup in San Jose. Hands-on thermal vacuum and vibration testing; FSAE named as a plus. $40/hr. Greenhouse, no account."
+  },
+  {
+   "company": "Astranis",
+   "title": "Mechanical Engineer Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "tier": "Startup",
+   "category": "Satellites / Design-build-test",
+   "url": "https://wellfound.com/jobs/4594746-mechanical-engineer-intern-summer-2027",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "control",
+    "composite",
+    "procure",
+    "assemble",
+    "integrate",
+    "build procedures"
+   ],
+   "status": "needs_info",
+   "notes": "Satellite startup in SF. Design-build-test brackets and mechanisms. Requires US citizen or green card (export rules). $29/hr. Greenhouse, no account."
   }
  ],
  "questions": []
