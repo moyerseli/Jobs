@@ -1,0 +1,249 @@
+{
+ "updated": "Dec 19, 2026",
+ "jobs": [
+  {
+   "company": "Applied Materials",
+   "title": "Summer 2027 Mechanical Engineer Intern",
+   "location": "Santa Clara, CA",
+   "tier": "Large",
+   "category": "Design / R&D",
+   "url": "https://careers.appliedmaterials.com/careers/job/790318339811?domain=appliedmaterials.com",
+   "deadline": "2026-12-31",
+   "score": 78,
+   "missing": [
+    "product design",
+    "mechanical systems",
+    "failure analysis",
+    "reliability",
+    "Siemens NX",
+    "Creo",
+    "machine design"
+   ],
+   "status": "tailored",
+   "notes": "Resume v2 includes your FEA wafer-bow project, which fits semiconductor equipment closely. Apply by Dec 31. Their careers portal may ask you to sign in; I'll check when we submit.",
+   "appliedAt": null
+  },
+  {
+   "company": "ASML",
+   "title": "Internship - Mechanical Design Engineer",
+   "location": "Wilton, CT",
+   "tier": "Large",
+   "category": "Precision design / Analysis",
+   "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Design-Engineer_J-00356215/apply",
+   "deadline": "",
+   "score": 70,
+   "missing": [
+    "thermal",
+    "modal",
+    "mechatronics",
+    "precision",
+    "optical",
+    "prototype",
+    "supplier",
+    "system integration",
+    "multidisciplinary"
+   ],
+   "status": "needs_info",
+   "notes": "WORKDAY ACCOUNT NEEDED. Create one if you want this job. Relocation: ASML says US interns 'may be eligible for relocation support, depending on the role and location', so it isn't guaranteed. Your wafer-bow FEA project is directly about lithography wafers.",
+   "appliedAt": null
+  },
+  {
+   "company": "ASML",
+   "title": "Internship - Mechanical Engineer",
+   "location": "Wilton, CT",
+   "tier": "Large",
+   "category": "Mechatronics / Design",
+   "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00358117/apply",
+   "deadline": "",
+   "score": 71,
+   "missing": [
+    "robotics",
+    "mechatronics",
+    "precision mechanics",
+    "opto-mechanics",
+    "suppliers",
+    "system integration",
+    "multidisciplinary"
+   ],
+   "status": "needs_info",
+   "notes": "WORKDAY ACCOUNT NEEDED. Create one if you want this job. Relocation 'may be' offered (ASML's US intern page), not guaranteed. Starts June 2 or 14, 2027. Pay $18-48/hr.",
+   "appliedAt": null
+  },
+  {
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Mechanical and Magnet Engineer (Spring or Summer 2027)",
+   "location": "Devens, MA",
+   "tier": "Mid-size",
+   "category": "Fusion / Design & Build",
+   "url": "https://jobs.lever.co/cfsenergy/2edaad6a-3def-479e-992e-b0c333b9022f",
+   "deadline": "",
+   "score": 74,
+   "missing": [
+    "troubleshooting",
+    "hardware design",
+    "multiphysics",
+    "design optimization",
+    "cost reduction",
+    "high voltage"
+   ],
+   "status": "rejected",
+   "notes": "Skipped: posting says interns on site pay for their own housing and transportation (no relocation assistance), which fails your out-of-state rule. Change the status if you want it anyway.",
+   "appliedAt": null
+  },
+  {
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Materials Test Engineer (Summer 2027)",
+   "location": "Devens, MA",
+   "tier": "Mid-size",
+   "category": "Materials R&D / Lab",
+   "url": "https://jobs.lever.co/cfsenergy/da8cc185-70d0-4a8e-b484-9866c71b593e",
+   "deadline": "",
+   "score": 48,
+   "missing": [
+    "FTIR",
+    "optical",
+    "SEM",
+    "polishing",
+    "metallurgy",
+    "microscopy",
+    "furnace",
+    "image",
+    "grain size",
+    "safety",
+    "high voltage"
+   ],
+   "status": "rejected",
+   "notes": "Skipped: no relocation assistance (interns pay their own housing and transportation).",
+   "appliedAt": null
+  },
+  {
+   "company": "Intuitive",
+   "title": "Mechanical Engineering Intern (Summer 2027)",
+   "location": "Sunnyvale, CA",
+   "tier": "Large",
+   "category": "Medical robotics / Design",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000147091674-mechanical-engineering-intern?oga=true",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "injection molding",
+    "electromechanical",
+    "mechatronics",
+    "test fixtures",
+    "medical device",
+    "surgical",
+    "robotics",
+    "cross-team"
+   ],
+   "status": "tailored",
+   "notes": "Resume v2 leads with your EMG/IMU wearable-sensor ML project (biomechanics fits a surgical robotics company). SmartRecruiters form, usually no account needed.",
+   "appliedAt": null
+  },
+  {
+   "company": "KLA",
+   "title": "Mechanical Engineering Internship (FaST group)",
+   "location": "Milpitas, CA",
+   "tier": "Large",
+   "category": "Semiconductor / Design & Test",
+   "url": "https://www.interndock.com/internships/kla/mechanical-engineering-internship-c7d6e6be-ac1b-48a3-9161-956571f18ed1",
+   "deadline": "",
+   "score": 73,
+   "missing": [
+    "design hardware",
+    "semiconductor",
+    "metrology",
+    "prototype"
+   ],
+   "status": "needs_info",
+   "notes": "WORKDAY ACCOUNT NEEDED (KLA uses Workday). Local to you, Milpitas.",
+   "appliedAt": null
+  },
+  {
+   "company": "Reliable Robotics",
+   "title": "Hardware Test Engineering Intern (Summer 2027)",
+   "location": "Mountain View, CA",
+   "tier": "Startup",
+   "category": "Aviation / Test",
+   "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
+   "deadline": "",
+   "score": 64,
+   "missing": [
+    "test stands",
+    "automated",
+    "mechanisms",
+    "requirements",
+    "production"
+   ],
+   "status": "tailored",
+   "notes": "Ashby form, no account needed. Local, Mountain View.",
+   "appliedAt": null
+  },
+  {
+   "company": "Simbe Robotics",
+   "title": "Hardware / Mechanical Engineering Intern (Spring & Summer 2027)",
+   "location": "Burlingame, CA",
+   "tier": "Startup",
+   "category": "Robotics / Hands-on",
+   "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
+   "deadline": "",
+   "score": 88,
+   "missing": [
+    "robot",
+    "electromechanical",
+    "sensors",
+    "actuators"
+   ],
+   "status": "tailored",
+   "notes": "Best fit so far: hands-on and asks for Formula SAE. Lever form, no account needed.",
+   "appliedAt": null
+  },
+  {
+   "company": "Zoox",
+   "title": "Hardware Engineer Intern, Vehicle Systems (Summer 2027)",
+   "location": "Foster City, CA",
+   "tier": "Large",
+   "category": "Automotive / Validation",
+   "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+   "deadline": "",
+   "score": 47,
+   "missing": [
+    "failures",
+    "diagnostic",
+    "quality",
+    "reliability",
+    "supplier",
+    "multimeter",
+    "oscilloscope",
+    "DFMEA",
+    "APQP",
+    "PPAP"
+   ],
+   "status": "tailored",
+   "notes": "Reach: leans electrical validation. Resume v2 leads with your Python sensor-data ML project. Lever form, no account needed.",
+   "appliedAt": null
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "question": "Have you used any of these? Answer yes/no for each.",
+   "context": "Siemens NX or Creo; injection-molded parts; oscilloscope/multimeter; SEM, FTIR, microscopy or polishing; DFMEA; sensors, motors or actuators; working with suppliers.",
+   "state": "open"
+  },
+  {
+   "n": 2,
+   "question": "Should I submit as soon as a resume is ready, or show you each batch first?",
+   "state": "open"
+  },
+  {
+   "n": 3,
+   "question": "When did you do the two class projects, and are the course labels right?",
+   "state": "open"
+  },
+  {
+   "n": 4,
+   "question": "What's your LinkedIn URL?",
+   "state": "open"
+  }
+ ]
+}
