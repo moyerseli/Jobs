@@ -209,31 +209,5 @@
    "appliedAt": null
   }
  ],
- "questions": [
-  {
-   "n": 1,
-   "question": "Have you used any of these? Answer yes/no for each.",
-   "context": "Siemens NX or Creo; injection-molded parts; oscilloscope/multimeter; SEM, FTIR, microscopy or polishing; DFMEA; sensors, motors or actuators; working with suppliers.",
-   "state": "closed",
-   "answer": "No NX/Creo or injection molding; yes to oscilloscope/multimeter, SEM/FTIR/microscopy/polishing, sensors/motors/actuators; partly DFMEA. Added to resumes."
-  },
-  {
-   "n": 2,
-   "question": "Should I submit as soon as a resume is ready, or show you each batch first?",
-   "state": "closed",
-   "answer": "Submit them if they look good."
-  },
-  {
-   "n": 3,
-   "question": "When did you do the two class projects, and are the course labels right?",
-   "state": "closed",
-   "answer": "Fall; MECH 151 (FEA) and MECH 258 (ML)."
-  },
-  {
-   "n": 4,
-   "question": "What's your LinkedIn URL?",
-   "state": "closed",
-   "answer": "Added to resumes."
-  }
- ]
+ "questions": []
 }
