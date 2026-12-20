@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 10:55 PM",
+ "updated": "Dec 19, 2026, 11:14 PM",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -19,9 +19,9 @@
     "Creo",
     "machine design"
    ],
-   "status": "tailored",
-   "notes": "Resume v2 includes your FEA wafer-bow project, which fits semiconductor equipment closely. Apply by Dec 31. Their careers portal may ask you to sign in; I'll check when we submit.",
-   "appliedAt": null
+   "status": "applied",
+   "notes": "Applied Dec 19 with the tailored resume.",
+   "appliedAt": "2026-12-19"
   },
   {
    "company": "ASML",
