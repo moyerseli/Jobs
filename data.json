@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 10:50 AM",
+ "updated": "Dec 21, 2026",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -649,6 +649,26 @@
    ],
    "status": "tailored",
    "notes": "Satellite startup in SF. Propulsion test: design and build test equipment, write test plans, run tests. US citizen required (you qualify). $29/hr. Greenhouse form."
+  },
+  {
+   "company": "Muon Space",
+   "title": "Spacecraft Test Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "tier": "Startup",
+   "category": "Satellites / Assembly, integration and test",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
+   "deadline": "",
+   "score": 56,
+   "missing": [
+    "test processes",
+    "thermal vacuum",
+    "vibration",
+    "functional testing",
+    "test stations",
+    "automation"
+   ],
+   "status": "tailored",
+   "notes": "Satellite startup, San Jose. Spacecraft test: test procedures, environmental tests (thermal vacuum, vibration), data analysis. Lists Formula SAE as a plus. $40/hr. Greenhouse form."
   }
  ],
  "questions": []
