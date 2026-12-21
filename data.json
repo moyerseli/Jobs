@@ -689,6 +689,26 @@
    ],
    "status": "needs_info",
    "notes": "Hands-on CNC programming and setup role in LA. Waiting on your CNC answers (issue #5). Greenhouse form."
+  },
+  {
+   "company": "Varda Space Industries",
+   "title": "Manufacturing Engineering Internship - Summer 2027",
+   "location": "El Segundo, CA",
+   "tier": "Startup",
+   "category": "Reentry capsules / Manufacturing",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
+   "deadline": "",
+   "score": 67,
+   "missing": [
+    "factory",
+    "production operations",
+    "project teams",
+    "manufacturing processes",
+    "statics",
+    "LabVIEW"
+   ],
+   "status": "tailored",
+   "notes": "Space capsule startup, El Segundo (in-state). Manufacturing: production tooling, DFM, factory layout, hands-on builds. Asks for FSAE-type project ownership. $33/hr plus housing. Greenhouse form."
   }
  ],
  "questions": [
