@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 10:45 AM",
+ "updated": "Dec 21, 2026",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -567,6 +567,26 @@
    ],
    "status": "tailored",
    "notes": "Electric aircraft startup, Palo Alto. Flight test internship. US citizen/PR required (you qualify). Lever form."
+  },
+  {
+   "company": "Hermeus",
+   "title": "Manufacturing Engineering Intern - Summer/Fall 2027",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Hypersonic aircraft / Manufacturing",
+   "url": "https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "flight hardware",
+    "non-conformances",
+    "technicians",
+    "floor layouts",
+    "capacity",
+    "time studies"
+   ],
+   "status": "tailored",
+   "notes": "Hypersonic aircraft startup, LA (in-state). Manufacturing engineering: tooling, DFM feedback, build procedures, hands-on with technicians. US person required (you qualify). Lever form."
   }
  ],
  "questions": []
