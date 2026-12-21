@@ -343,6 +343,44 @@
    ],
    "status": "tailored",
    "notes": "Local CFS site in Milpitas (the Massachusetts ones were skipped for relocation). Asks for Formula SAE, hands-on assembly, machining, 3D printing. Lever form."
+  },
+  {
+   "company": "Pivotal",
+   "title": "Internship, Mechanical Engineering (Summer 2027)",
+   "location": "Palo Alto, CA",
+   "tier": "Startup",
+   "category": "eVTOL aircraft / Design",
+   "url": "https://jobs.lever.co/pivotal/b7f01112-1ca4-47c4-bd34-c291206bd506",
+   "deadline": "",
+   "score": 77,
+   "missing": [
+    "mechanical design",
+    "3D modeling",
+    "CATIA",
+    "integration",
+    "engineering changes"
+   ],
+   "status": "needs_info",
+   "notes": "Personal eVTOL aircraft startup. Prefers Formula SAE / EV motorsports. Requires US citizen or permanent resident. Lever form."
+  },
+  {
+   "company": "Hermeus",
+   "title": "Mechanical Engineering Intern - Spring/Summer 2027",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Hypersonic aircraft / Structures",
+   "url": "https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60",
+   "deadline": "",
+   "score": 74,
+   "missing": [
+    "thermal analysis",
+    "cost",
+    "supply chain",
+    "hydraulics",
+    "propulsion"
+   ],
+   "status": "needs_info",
+   "notes": "Hypersonic aircraft startup, LA site (in-state). Structural design with hand calcs + FEA. Requires US person status. $25-33/hr. Lever form."
   }
  ],
  "questions": []
