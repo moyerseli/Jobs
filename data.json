@@ -381,6 +381,23 @@
    ],
    "status": "needs_info",
    "notes": "Hypersonic aircraft startup, LA site (in-state). Structural design with hand calcs + FEA. Requires US person status. $25-33/hr. Lever form."
+  },
+  {
+   "company": "Lawrence Livermore National Laboratory",
+   "title": "Materials Engineering Division (MED) Undergraduate Intern - Summer 2027",
+   "location": "Livermore, CA",
+   "tier": "National lab",
+   "category": "Materials research",
+   "url": "https://jobs.smartrecruiters.com/LLNL/3743990015127766-materials-engineering-division-med-undergraduate-intern-summer-2027",
+   "deadline": "",
+   "score": 85,
+   "missing": [
+    "materials science",
+    "teamwork",
+    "seminars"
+   ],
+   "status": "tailored",
+   "notes": "Research role at a national lab, matches your nanoindentation + LAMMPS research and Fortera materials work. $23-32/hr. No US citizenship required. SmartRecruiters form."
   }
  ],
  "questions": []
