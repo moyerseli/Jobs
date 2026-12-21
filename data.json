@@ -360,8 +360,9 @@
     "integration",
     "engineering changes"
    ],
-   "status": "rejected",
-   "notes": "Closed: posting was taken down (Dec 21)."
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Hermeus",
