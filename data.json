@@ -749,6 +749,26 @@
    ],
    "status": "tailored",
    "notes": "Autonomous truck company, Mountain View. General hardware internship application: build, test and maintain truck hardware. No references, no account. Greenhouse form."
+  },
+  {
+   "company": "General Matter",
+   "title": "Summer 2027 Internship - Manufacturing Engineering",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Nuclear fuel enrichment / Manufacturing",
+   "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5376060008",
+   "deadline": "",
+   "score": 60,
+   "missing": [
+    "manufacturing processes",
+    "safety",
+    "performance",
+    "cost",
+    "assemblies",
+    "shop floor"
+   ],
+   "status": "tailored",
+   "notes": "Nuclear fuel startup in LA (in-state). Manufacturing: build test stands and prototypes, DFM, root cause. You'll need to attach an unofficial transcript yourself. Asks about Q clearance eligibility (US citizen). No references. Greenhouse form."
   }
  ],
  "questions": [
