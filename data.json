@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026",
+ "updated": "Dec 21, 2026, 10:50 AM",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -529,8 +529,9 @@
     "Siemens NX",
     "leadership"
    ],
-   "status": "tailored",
-   "notes": "Hypersonic aircraft startup, LA. Structures internship. US person required (you qualify). Lever form."
+   "status": "applied",
+   "notes": "Hypersonic aircraft startup, LA. Structures internship. US person required (you qualify). Lever form.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "CesiumAstro",
@@ -565,8 +566,9 @@
     "hardware-in-loop",
     "organization"
    ],
-   "status": "tailored",
-   "notes": "Electric aircraft startup, Palo Alto. Flight test internship. US citizen/PR required (you qualify). Lever form."
+   "status": "applied",
+   "notes": "Electric aircraft startup, Palo Alto. Flight test internship. US citizen/PR required (you qualify). Lever form.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Hermeus",
@@ -585,8 +587,9 @@
     "capacity",
     "time studies"
    ],
-   "status": "tailored",
-   "notes": "Hypersonic aircraft startup, LA (in-state). Manufacturing engineering: tooling, DFM feedback, build procedures, hands-on with technicians. US person required (you qualify). Lever form."
+   "status": "applied",
+   "notes": "Hypersonic aircraft startup, LA (in-state). Manufacturing engineering: tooling, DFM feedback, build procedures, hands-on with technicians. US person required (you qualify). Lever form.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Arc Boats",
