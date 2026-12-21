@@ -379,8 +379,8 @@
     "hydraulics",
     "propulsion"
    ],
-   "status": "needs_info",
-   "notes": "Hypersonic aircraft startup, LA site (in-state). Structural design with hand calcs + FEA. Requires US person status. $25-33/hr. Lever form."
+   "status": "rejected",
+   "notes": "Closed: posting changed to Fall 2027 only. Replaced by the Hermeus Structures internship."
   },
   {
    "company": "Lawrence Livermore National Laboratory",
@@ -398,6 +398,174 @@
    ],
    "status": "tailored",
    "notes": "Research role at a national lab, matches your nanoindentation + LAMMPS research and Fortera materials work. $23-32/hr. No US citizenship required. SmartRecruiters form."
+  },
+  {
+   "company": "Pacific Fusion",
+   "title": "Summer 2027 Structures & Tooling Engineering Internship",
+   "location": "San Leandro, CA",
+   "tier": "Startup",
+   "category": "Fusion / Structural analysis",
+   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
+   "deadline": "",
+   "score": 63,
+   "missing": [
+    "strain",
+    "displacement",
+    "fatigue",
+    "alignment",
+    "prototypes",
+    "test stands"
+   ],
+   "status": "tailored",
+   "notes": "Fusion startup, San Leandro. Structures and tooling: hand calcs + FEA, fixtures. Greenhouse form, so you attach the PDF."
+  },
+  {
+   "company": "Kairos Power",
+   "title": "Mechanical and Manufacturing Engineering Internship - Summer 2027",
+   "location": "Alameda, CA",
+   "tier": "Mid-size",
+   "category": "Advanced nuclear / Design-test-manufacturing",
+   "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123676004",
+   "deadline": "",
+   "score": 52,
+   "missing": [
+    "technical reports",
+    "troubleshooting",
+    "fabrication",
+    "assembly",
+    "prototypes",
+    "reliability"
+   ],
+   "status": "tailored",
+   "notes": "Advanced nuclear company in Alameda. Design, test and manufacturing rotations, hands-on. Greenhouse form."
+  },
+  {
+   "company": "Kairos Power",
+   "title": "Chemical and Materials Engineering Internship - Summer 2027",
+   "location": "Alameda, CA",
+   "tier": "Mid-size",
+   "category": "Advanced nuclear / Materials test",
+   "url": "https://job-boards.greenhouse.io/kairospower/jobs/6122803004",
+   "deadline": "",
+   "score": 71,
+   "missing": [
+    "laboratory",
+    "experimental design",
+    "data collection",
+    "troubleshooting",
+    "technical reviews"
+   ],
+   "status": "tailored",
+   "notes": "Kairos Power materials testing role in Alameda. Matches your XRD/SEM/nanoindentation work. Greenhouse form."
+  },
+  {
+   "company": "Muon Space",
+   "title": "Thermal Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "tier": "Startup",
+   "category": "Spacecraft / Thermal",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5253474007",
+   "deadline": "",
+   "score": 82,
+   "missing": [
+    "characterize",
+    "numerical",
+    "Thermal Desktop"
+   ],
+   "status": "tailored",
+   "notes": "Satellite startup, San Jose. Thermal analysis and thermal vacuum test. Greenhouse form."
+  },
+  {
+   "company": "Freeform",
+   "title": "Mechanical Engineering Intern (Summer 2027)",
+   "location": "Hawthorne, CA",
+   "tier": "Startup",
+   "category": "Metal 3D printing / Design-build",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
+   "deadline": "",
+   "score": 84,
+   "missing": [
+    "prototyping",
+    "reliability",
+    "ownership"
+   ],
+   "status": "tailored",
+   "notes": "Metal 3D printing startup, Hawthorne (in-state). Machine design and hardware build. Greenhouse form."
+  },
+  {
+   "company": "Verkada",
+   "title": "Product Design Mechanical Engineer (Summer Co-op)",
+   "location": "San Mateo, CA",
+   "tier": "Mid-size",
+   "category": "Consumer/IoT hardware / Product design",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+   "deadline": "",
+   "score": 74,
+   "missing": [
+    "mechanical design",
+    "mass production",
+    "vendor",
+    "inspection",
+    "sealing"
+   ],
+   "status": "tailored",
+   "notes": "Security hardware company, San Mateo co-op. Product design: enclosures, DFM, test. Greenhouse form."
+  },
+  {
+   "company": "Hermeus",
+   "title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Hypersonic aircraft / Structures",
+   "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
+   "deadline": "",
+   "score": 76,
+   "missing": [
+    "flight",
+    "part count",
+    "assembly",
+    "build processes",
+    "Siemens NX",
+    "leadership"
+   ],
+   "status": "needs_info",
+   "notes": "Hypersonic aircraft startup, LA. Structures internship. Requires US person status (citizenship question). Lever form."
+  },
+  {
+   "company": "CesiumAstro",
+   "title": "Summer 2027 - Mechanical Engineering Internship",
+   "location": "El Segundo, CA",
+   "tier": "Startup",
+   "category": "Space comms hardware / Structures & thermal",
+   "url": "https://jobs.lever.co/CesiumAstro/6bbaaee4-2d16-4fcf-89ba-f6791960a099",
+   "deadline": "",
+   "score": 78,
+   "missing": [
+    "packaging",
+    "mechanisms",
+    "ANSYS",
+    "composite"
+   ],
+   "status": "needs_info",
+   "notes": "Phased-array satellite hardware, El Segundo. Requires US person status (citizenship question). Lever form."
+  },
+  {
+   "company": "Pivotal",
+   "title": "Internship, Flight Test Engineer (Summer 2027)",
+   "location": "Palo Alto, CA",
+   "tier": "Startup",
+   "category": "eVTOL aircraft / Flight test",
+   "url": "https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b",
+   "deadline": "",
+   "score": 78,
+   "missing": [
+    "flight test",
+    "post-flight analysis",
+    "hardware-in-loop",
+    "organization"
+   ],
+   "status": "needs_info",
+   "notes": "Electric aircraft startup, Palo Alto. Flight test internship. Requires US citizen or permanent resident. Lever form."
   }
  ],
  "questions": []
