@@ -1,5 +1,5 @@
 {
- "updated": "Dec 19, 2026, 11:26 PM",
+ "updated": "Dec 21, 2026, 10:35 AM",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -127,9 +127,9 @@
     "robotics",
     "cross-team"
    ],
-   "status": "tailored",
-   "notes": "Resume v2 leads with your EMG/IMU wearable-sensor ML project (biomechanics fits a surgical robotics company). SmartRecruiters form, usually no account needed.",
-   "appliedAt": null
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "KLA",
@@ -204,9 +204,9 @@
     "APQP",
     "PPAP"
    ],
-   "status": "tailored",
-   "notes": "Reach: leans electrical validation. Resume v2 leads with your Python sensor-data ML project. Lever form, no account needed.",
-   "appliedAt": null
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Pacific Fusion",
@@ -227,8 +227,9 @@
     "vibrations",
     "robotics"
    ],
-   "status": "tailored",
-   "notes": "Fusion startup, very strong fit: asks for hand calcs + FEA, GD&T, DFM/DFA, SolidWorks, machining, Python/MATLAB. Local (San Leandro). Greenhouse, no account."
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Lightmatter",
@@ -249,8 +250,9 @@
     "packaging",
     "optical"
    ],
-   "status": "tailored",
-   "notes": "Photonics chip startup. Mixes GD&T drawings with Python automation and ML, which matches your combo. $43-47/hr. Greenhouse, no account."
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Peak Energy",
@@ -272,8 +274,9 @@
     "Siemens NX",
     "CATIA"
    ],
-   "status": "tailored",
-   "notes": "Sodium-ion battery startup. Battery module design, sheet metal, prototyping; your FSAE accumulator work fits. $35/hr. Greenhouse, no account."
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
   },
   {
    "company": "Muon Space",
@@ -298,8 +301,8 @@
     "LabVIEW",
     "strain gauge"
    ],
-   "status": "tailored",
-   "notes": "Satellite startup in San Jose. Hands-on thermal vacuum and vibration testing; FSAE named as a plus. $40/hr. Greenhouse, no account."
+   "status": "rejected",
+   "notes": "Posting closed before applying."
   },
   {
    "company": "Astranis",
