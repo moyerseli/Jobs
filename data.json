@@ -669,7 +669,34 @@
    ],
    "status": "tailored",
    "notes": "Satellite startup, San Jose. Spacecraft test: test procedures, environmental tests (thermal vacuum, vibration), data analysis. Lists Formula SAE as a plus. $40/hr. Greenhouse form."
+  },
+  {
+   "company": "Freeform",
+   "title": "Manufacturing Engineering Intern, CNC Machining (Summer 2027)",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Metal 3D printing / CNC machining",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003",
+   "deadline": "",
+   "score": 44,
+   "missing": [
+    "multi-axis",
+    "Haas",
+    "setup",
+    "cutting tools",
+    "speeds",
+    "feeds"
+   ],
+   "status": "needs_info",
+   "notes": "Hands-on CNC programming and setup role in LA. Waiting on your CNC answers (issue #5). Greenhouse form."
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "n": 5,
+   "state": "open",
+   "question": "Which CNC tasks have you done? (Freeform CNC machining internship)",
+   "context": "Answer yes or no on GitHub issue #5: writing CNC programs or CAM, setting up jobs, running a Haas, picking speeds and feeds, working with machinists. I'm holding this job until you answer."
+  }
+ ]
 }
