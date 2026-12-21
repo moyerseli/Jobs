@@ -1,742 +1,762 @@
 {
-  "updated": "Dec 21, 2026",
-  "jobs": [
-    {
-      "company": "Applied Materials",
-      "title": "Summer 2027 Mechanical Engineer Intern",
-      "location": "Santa Clara, CA",
-      "tier": "Large",
-      "category": "Design / R&D",
-      "url": "https://careers.appliedmaterials.com/careers/job/790318339811?domain=appliedmaterials.com",
-      "deadline": "2026-12-31",
-      "score": 78,
-      "missing": [
-        "product design",
-        "mechanical systems",
-        "failure analysis",
-        "reliability",
-        "Siemens NX",
-        "Creo",
-        "machine design"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 19 with the tailored resume.",
-      "appliedAt": "2026-12-19"
-    },
-    {
-      "company": "ASML",
-      "title": "Internship - Mechanical Design Engineer",
-      "location": "Wilton, CT",
-      "tier": "Large",
-      "category": "Precision design / Analysis",
-      "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Design-Engineer_J-00356215/apply",
-      "deadline": "",
-      "score": 70,
-      "missing": [
-        "modal",
-        "mechatronics",
-        "precision",
-        "optical",
-        "prototype",
-        "supplier",
-        "system integration",
-        "multidisciplinary"
-      ],
-      "status": "needs_info",
-      "notes": "WORKDAY ACCOUNT NEEDED. Create one if you want this job. Relocation: ASML says US interns 'may be eligible for relocation support, depending on the role and location', so it isn't guaranteed. Your wafer-bow FEA project is directly about lithography wafers.",
-      "appliedAt": null
-    },
-    {
-      "company": "ASML",
-      "title": "Internship - Mechanical Engineer",
-      "location": "Wilton, CT",
-      "tier": "Large",
-      "category": "Mechatronics / Design",
-      "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00358117/apply",
-      "deadline": "",
-      "score": 71,
-      "missing": [
-        "robotics",
-        "mechatronics",
-        "precision mechanics",
-        "opto-mechanics",
-        "suppliers",
-        "system integration",
-        "multidisciplinary"
-      ],
-      "status": "needs_info",
-      "notes": "WORKDAY ACCOUNT NEEDED. Create one if you want this job. Relocation 'may be' offered (ASML's US intern page), not guaranteed. Starts June 2 or 14, 2027. Pay $18-48/hr.",
-      "appliedAt": null
-    },
-    {
-      "company": "Commonwealth Fusion Systems",
-      "title": "Intern - Mechanical and Magnet Engineer (Spring or Summer 2027)",
-      "location": "Devens, MA",
-      "tier": "Mid-size",
-      "category": "Fusion / Design & Build",
-      "url": "https://jobs.lever.co/cfsenergy/2edaad6a-3def-479e-992e-b0c333b9022f",
-      "deadline": "",
-      "score": 74,
-      "missing": [
-        "troubleshooting",
-        "hardware design",
-        "design optimization",
-        "cost reduction",
-        "high voltage"
-      ],
-      "status": "rejected",
-      "notes": "Skipped: posting says interns on site pay for their own housing and transportation (no relocation assistance), which fails your out-of-state rule. Change the status if you want it anyway.",
-      "appliedAt": null
-    },
-    {
-      "company": "Commonwealth Fusion Systems",
-      "title": "Intern - Materials Test Engineer (Summer 2027)",
-      "location": "Devens, MA",
-      "tier": "Mid-size",
-      "category": "Materials R&D / Lab",
-      "url": "https://jobs.lever.co/cfsenergy/da8cc185-70d0-4a8e-b484-9866c71b593e",
-      "deadline": "",
-      "score": 71,
-      "missing": [
-        "metallurgy",
-        "furnace",
-        "image",
-        "grain size",
-        "safety",
-        "high voltage"
-      ],
-      "status": "rejected",
-      "notes": "Skipped: no relocation assistance (interns pay their own housing and transportation).",
-      "appliedAt": null
-    },
-    {
-      "company": "Intuitive",
-      "title": "Mechanical Engineering Intern (Summer 2027)",
-      "location": "Sunnyvale, CA",
-      "tier": "Large",
-      "category": "Medical robotics / Design",
-      "url": "https://jobs.smartrecruiters.com/Intuitive/744000147091674-mechanical-engineering-intern?oga=true",
-      "deadline": "",
-      "score": 72,
-      "missing": [
-        "injection molding",
-        "mechatronics",
-        "test fixtures",
-        "medical device",
-        "surgical",
-        "robotics",
-        "cross-team"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 21 with the tailored resume.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "KLA",
-      "title": "Mechanical Engineering Internship (FaST group)",
-      "location": "Milpitas, CA",
-      "tier": "Large",
-      "category": "Semiconductor / Design & Test",
-      "url": "https://www.interndock.com/internships/kla/mechanical-engineering-internship-c7d6e6be-ac1b-48a3-9161-956571f18ed1",
-      "deadline": "",
-      "score": 73,
-      "missing": [
-        "design hardware",
-        "semiconductor",
-        "metrology",
-        "prototype"
-      ],
-      "status": "needs_info",
-      "notes": "WORKDAY ACCOUNT NEEDED (KLA uses Workday). Local to you, Milpitas.",
-      "appliedAt": null
-    },
-    {
-      "company": "Reliable Robotics",
-      "title": "Hardware Test Engineering Intern (Summer 2027)",
-      "location": "Mountain View, CA",
-      "tier": "Startup",
-      "category": "Aviation / Test",
-      "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
-      "deadline": "",
-      "score": 64,
-      "missing": [
-        "test stands",
-        "automated",
-        "mechanisms",
-        "requirements",
-        "production"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 19 with the tailored resume.",
-      "appliedAt": "2026-12-19"
-    },
-    {
-      "company": "Simbe Robotics",
-      "title": "Hardware / Mechanical Engineering Intern (Spring & Summer 2027)",
-      "location": "Burlingame, CA",
-      "tier": "Startup",
-      "category": "Robotics / Hands-on",
-      "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
-      "deadline": "",
-      "score": 97,
-      "missing": [
-        "robot"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 19 with the tailored resume.",
-      "appliedAt": "2026-12-19"
-    },
-    {
-      "company": "Zoox",
-      "title": "Hardware Engineer Intern, Vehicle Systems (Summer 2027)",
-      "location": "Foster City, CA",
-      "tier": "Large",
-      "category": "Automotive / Validation",
-      "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-      "deadline": "",
-      "score": 63,
-      "missing": [
-        "failures",
-        "diagnostic",
-        "quality",
-        "reliability",
-        "supplier",
-        "APQP",
-        "PPAP"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 21 with the tailored resume.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Pacific Fusion",
-      "title": "Summer 2027 Mechanical Engineering, Precision Positioning and Alignment Internship",
-      "location": "San Leandro, CA",
-      "tier": "Startup",
-      "category": "Fusion / Precision design",
-      "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009",
-      "deadline": "",
-      "score": 73,
-      "missing": [
-        "precision",
-        "alignment",
-        "metrology",
-        "requirements",
-        "rapid prototyping",
-        "optics",
-        "vibrations",
-        "robotics"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 21 with the tailored resume.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Lightmatter",
-      "title": "Packaging Mechanical Design Internship - Summer 2027",
-      "location": "Mountain View, CA",
-      "tier": "Startup",
-      "category": "Photonics / Design automation",
-      "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5479684008",
-      "deadline": "",
-      "score": 67,
-      "missing": [
-        "manufacturing processes",
-        "strength of materials",
-        "data processing",
-        "Creo",
-        "precision",
-        "microelectronics",
-        "packaging",
-        "optical"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 21 with the tailored resume.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Peak Energy",
-      "title": "Mechanical Design Intern (Summer 2027)",
-      "location": "Burlingame, CA",
-      "tier": "Startup",
-      "category": "Energy storage / Hands-on design",
-      "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5317339007",
-      "deadline": "",
-      "score": 61,
-      "missing": [
-        "assembly",
-        "plastic",
-        "high current",
-        "harness",
-        "mass production",
-        "electrical",
-        "CFD",
-        "Siemens NX",
-        "CATIA"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 21 with the tailored resume.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Muon Space",
-      "title": "Environmental Test Engineering Intern (Summer 2027)",
-      "location": "San Jose, CA",
-      "tier": "Startup",
-      "category": "Spacecraft / Test",
-      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256286007",
-      "deadline": "",
-      "score": 56,
-      "missing": [
-        "environmental testing",
-        "vibration",
-        "qualification",
-        "troubleshooting",
-        "data acquisition",
-        "automation",
-        "scripting",
-        "reports",
-        "first-principles",
-        "hardware",
-        "LabVIEW",
-        "strain gauge"
-      ],
-      "status": "rejected",
-      "notes": "Posting closed before applying."
-    },
-    {
-      "company": "Astranis",
-      "title": "Assembly, Integration, and Test Intern (Summer 2027)",
-      "location": "San Francisco, CA",
-      "tier": "Startup",
-      "category": "Satellites / Design-build-test",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4704761006",
-      "deadline": "",
-      "score": 68,
-      "missing": [
-        "control",
-        "composite",
-        "procure",
-        "assemble",
-        "integrate",
-        "build procedures"
-      ],
-      "status": "tailored",
-      "notes": "Satellite startup in SF. Hands-on satellite assembly and test. Greenhouse form."
-    },
-    {
-      "company": "Commonwealth Fusion Systems",
-      "title": "Intern, Mechanical Engineer, Summer 2027",
-      "location": "Milpitas, CA",
-      "tier": "Mid-size",
-      "category": "Fusion / Design-build-test",
-      "url": "https://jobs.lever.co/cfsenergy/9690a768-362f-4df8-86a1-554b896cbc76",
-      "deadline": "",
-      "score": 68,
-      "missing": [
-        "engineering analysis",
-        "fabrication",
-        "prototyping",
-        "organizational",
-        "high voltage",
-        "safety"
-      ],
-      "status": "rejected",
-      "notes": "Posting was taken down. Remaining CFS internships are in Massachusetts with no relocation help, so skipped."
-    },
-    {
-      "company": "Pivotal",
-      "title": "Internship, Mechanical Engineering (Summer 2027)",
-      "location": "Palo Alto, CA",
-      "tier": "Startup",
-      "category": "eVTOL aircraft / Design",
-      "url": "https://jobs.lever.co/pivotal/b7f01112-1ca4-47c4-bd34-c291206bd506",
-      "deadline": "",
-      "score": 77,
-      "missing": [
-        "mechanical design",
-        "3D modeling",
-        "CATIA",
-        "integration",
-        "engineering changes"
-      ],
-      "status": "applied",
-      "notes": "Applied Dec 21 with the tailored resume.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Hermeus",
-      "title": "Mechanical Engineering Intern - Spring/Summer 2027",
-      "location": "Los Angeles, CA",
-      "tier": "Startup",
-      "category": "Hypersonic aircraft / Structures",
-      "url": "https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60",
-      "deadline": "",
-      "score": 74,
-      "missing": [
-        "thermal analysis",
-        "cost",
-        "supply chain",
-        "hydraulics",
-        "propulsion"
-      ],
-      "status": "rejected",
-      "notes": "Closed: posting changed to Fall 2027 only. Replaced by the Hermeus Structures internship."
-    },
-    {
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Materials Engineering Division (MED) Undergraduate Intern - Summer 2027",
-      "location": "Livermore, CA",
-      "tier": "National lab",
-      "category": "Materials research",
-      "url": "https://jobs.smartrecruiters.com/LLNL/3743990015127766-materials-engineering-division-med-undergraduate-intern-summer-2027",
-      "deadline": "",
-      "score": 85,
-      "missing": [
-        "materials science",
-        "teamwork",
-        "seminars"
-      ],
-      "status": "applied",
-      "notes": "Research role at a national lab, matches your nanoindentation + LAMMPS research and Fortera materials work. $23-32/hr. No US citizenship required. SmartRecruiters form.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Pacific Fusion",
-      "title": "Summer 2027 Structures & Tooling Engineering Internship",
-      "location": "San Leandro, CA",
-      "tier": "Startup",
-      "category": "Fusion / Structural analysis",
-      "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
-      "deadline": "",
-      "score": 63,
-      "missing": [
-        "strain",
-        "displacement",
-        "fatigue",
-        "alignment",
-        "prototypes",
-        "test stands"
-      ],
-      "status": "applied",
-      "notes": "Fusion startup, San Leandro. Structures and tooling: hand calcs + FEA, fixtures. Greenhouse form, so you attach the PDF."
-    },
-    {
-      "company": "Kairos Power",
-      "title": "Mechanical and Manufacturing Engineering Internship - Summer 2027",
-      "location": "Alameda, CA",
-      "tier": "Mid-size",
-      "category": "Advanced nuclear / Design-test-manufacturing",
-      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123676004",
-      "deadline": "",
-      "score": 52,
-      "missing": [
-        "technical reports",
-        "troubleshooting",
-        "fabrication",
-        "assembly",
-        "prototypes",
-        "reliability"
-      ],
-      "status": "applied",
-      "notes": "Advanced nuclear company in Alameda. Design, test and manufacturing rotations, hands-on. Greenhouse form."
-    },
-    {
-      "company": "Kairos Power",
-      "title": "Chemical and Materials Engineering Internship - Summer 2027",
-      "location": "Alameda, CA",
-      "tier": "Mid-size",
-      "category": "Advanced nuclear / Materials test",
-      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6122803004",
-      "deadline": "",
-      "score": 71,
-      "missing": [
-        "laboratory",
-        "experimental design",
-        "data collection",
-        "troubleshooting",
-        "technical reviews"
-      ],
-      "status": "applied",
-      "notes": "Kairos Power materials testing role in Alameda. Matches your XRD/SEM/nanoindentation work. Greenhouse form."
-    },
-    {
-      "company": "Muon Space",
-      "title": "Thermal Engineering Intern (Summer 2027)",
-      "location": "San Jose, CA",
-      "tier": "Startup",
-      "category": "Spacecraft / Thermal",
-      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5253474007",
-      "deadline": "",
-      "score": 82,
-      "missing": [
-        "characterize",
-        "numerical",
-        "Thermal Desktop"
-      ],
-      "status": "applied",
-      "notes": "Satellite startup, San Jose. Thermal analysis and thermal vacuum test. Greenhouse form."
-    },
-    {
-      "company": "Freeform",
-      "title": "Mechanical Engineering Intern (Summer 2027)",
-      "location": "Hawthorne, CA",
-      "tier": "Startup",
-      "category": "Metal 3D printing / Design-build",
-      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
-      "deadline": "",
-      "score": 84,
-      "missing": [
-        "prototyping",
-        "reliability",
-        "ownership"
-      ],
-      "status": "applied",
-      "notes": "Metal 3D printing startup, Hawthorne (in-state). Machine design and hardware build. Greenhouse form."
-    },
-    {
-      "company": "Verkada",
-      "title": "Product Design Mechanical Engineer (Summer Co-op)",
-      "location": "San Mateo, CA",
-      "tier": "Mid-size",
-      "category": "Consumer/IoT hardware / Product design",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
-      "deadline": "",
-      "score": 74,
-      "missing": [
-        "mechanical design",
-        "mass production",
-        "vendor",
-        "inspection",
-        "sealing"
-      ],
-      "status": "applied",
-      "notes": "Security hardware company, San Mateo co-op. Product design: enclosures, DFM, test. Greenhouse form."
-    },
-    {
-      "company": "Hermeus",
-      "title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
-      "location": "Los Angeles, CA",
-      "tier": "Startup",
-      "category": "Hypersonic aircraft / Structures",
-      "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
-      "deadline": "",
-      "score": 76,
-      "missing": [
-        "flight",
-        "part count",
-        "assembly",
-        "build processes",
-        "Siemens NX",
-        "leadership"
-      ],
-      "status": "applied",
-      "notes": "Hypersonic aircraft startup, LA. Structures internship. US person required (you qualify). Lever form.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "CesiumAstro",
-      "title": "Summer 2027 - Mechanical Engineering Internship",
-      "location": "El Segundo, CA",
-      "tier": "Startup",
-      "category": "Space comms hardware / Structures & thermal",
-      "url": "https://jobs.lever.co/CesiumAstro/6bbaaee4-2d16-4fcf-89ba-f6791960a099",
-      "deadline": "",
-      "score": 78,
-      "missing": [
-        "packaging",
-        "mechanisms",
-        "ANSYS",
-        "composite"
-      ],
-      "status": "applied",
-      "notes": "Phased-array satellite hardware, El Segundo. US person required (you qualify). Lever form."
-    },
-    {
-      "company": "Pivotal",
-      "title": "Internship, Flight Test Engineer (Summer 2027)",
-      "location": "Palo Alto, CA",
-      "tier": "Startup",
-      "category": "eVTOL aircraft / Flight test",
-      "url": "https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b",
-      "deadline": "",
-      "score": 78,
-      "missing": [
-        "flight test",
-        "post-flight analysis",
-        "hardware-in-loop",
-        "organization"
-      ],
-      "status": "applied",
-      "notes": "Electric aircraft startup, Palo Alto. Flight test internship. US citizen/PR required (you qualify). Lever form.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Hermeus",
-      "title": "Manufacturing Engineering Intern - Summer/Fall 2027",
-      "location": "Los Angeles, CA",
-      "tier": "Startup",
-      "category": "Hypersonic aircraft / Manufacturing",
-      "url": "https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06",
-      "deadline": "",
-      "score": 68,
-      "missing": [
-        "flight hardware",
-        "non-conformances",
-        "technicians",
-        "floor layouts",
-        "capacity",
-        "time studies"
-      ],
-      "status": "applied",
-      "notes": "Hypersonic aircraft startup, LA (in-state). Manufacturing engineering: tooling, DFM feedback, build procedures, hands-on with technicians. US person required (you qualify). Lever form.",
-      "appliedAt": "2026-12-21"
-    },
-    {
-      "company": "Arc Boats",
-      "title": "Mechanical Engineering Intern - Powertrain",
-      "location": "Torrance, CA",
-      "tier": "Startup",
-      "category": "Electric boats / Powertrain hardware",
-      "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008",
-      "deadline": "",
-      "score": 84,
-      "missing": [
-        "specifications",
-        "Simulink",
-        "time management",
-        "ownership"
-      ],
-      "status": "applied",
-      "notes": "Electric boat startup in Torrance (in-state). Powertrain hardware: design, prototype, test. Asks for Formula SAE, FEA, CNC and sheet metal. June 14 to Aug 20. Greenhouse form."
-    },
-    {
-      "company": "Inversion Space",
-      "title": "Mechanical Engineer - Summer Internship 2027",
-      "location": "Playa Vista, CA",
-      "tier": "Startup",
-      "category": "Reentry spacecraft / Mechanical design-build-test",
-      "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4743740005",
-      "deadline": "",
-      "score": 67,
-      "missing": [
-        "mechanisms",
-        "test equipment",
-        "vibration",
-        "assembly procedures",
-        "technicians",
-        "troubleshoot"
-      ],
-      "status": "applied",
-      "notes": "Reentry spacecraft startup, Playa Vista (in-state). Hands-on mechanical design, analysis, build and test. Greenhouse form."
-    },
-    {
-      "company": "Astranis",
-      "title": "Propulsion Test Intern (Summer 2027)",
-      "location": "San Francisco, CA",
-      "tier": "Startup",
-      "category": "Satellites / Propulsion test",
-      "url": "https://job-boards.greenhouse.io/astranis/jobs/4705640006",
-      "deadline": "",
-      "score": 73,
-      "missing": [
-        "qualify",
-        "trade studies",
-        "requirements",
-        "propulsion",
-        "ERP",
-        "aerospace"
-      ],
-      "status": "applied",
-      "notes": "Satellite startup in SF. Propulsion test: design and build test equipment, write test plans, run tests. US citizen required (you qualify). $29/hr. Greenhouse form."
-    },
-    {
-      "company": "Muon Space",
-      "title": "Spacecraft Test Engineering Intern (Summer 2027)",
-      "location": "San Jose, CA",
-      "tier": "Startup",
-      "category": "Satellites / Assembly, integration and test",
-      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
-      "deadline": "",
-      "score": 56,
-      "missing": [
-        "test processes",
-        "thermal vacuum",
-        "vibration",
-        "functional testing",
-        "test stations",
-        "automation"
-      ],
-      "status": "applied",
-      "notes": "Satellite startup, San Jose. Spacecraft test: test procedures, environmental tests (thermal vacuum, vibration), data analysis. Lists Formula SAE as a plus. $40/hr. Greenhouse form."
-    },
-    {
-      "company": "Freeform",
-      "title": "Manufacturing Engineering Intern, CNC Machining (Summer 2027)",
-      "location": "Los Angeles, CA",
-      "tier": "Startup",
-      "category": "Metal 3D printing / CNC machining",
-      "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003",
-      "deadline": "",
-      "score": 44,
-      "missing": [
-        "multi-axis",
-        "Haas",
-        "setup",
-        "cutting tools",
-        "speeds",
-        "feeds"
-      ],
-      "status": "needs_info",
-      "notes": "Hands-on CNC programming and setup role in LA. Waiting on your CNC answers (issue #5). Greenhouse form."
-    },
-    {
-      "company": "Varda Space Industries",
-      "title": "Manufacturing Engineering Internship - Summer 2027",
-      "location": "El Segundo, CA",
-      "tier": "Startup",
-      "category": "Reentry capsules / Manufacturing",
-      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
-      "deadline": "",
-      "score": 67,
-      "missing": [
-        "factory",
-        "production operations",
-        "project teams",
-        "manufacturing processes",
-        "statics",
-        "LabVIEW"
-      ],
-      "status": "applied",
-      "notes": "Space capsule startup, El Segundo (in-state). Manufacturing: production tooling, DFM, factory layout, hands-on builds. Asks for FSAE-type project ownership. $33/hr plus housing. Greenhouse form."
-    },
-    {
-      "company": "Senra Systems",
-      "title": "Emerging Talent - Manufacturing Engineering Intern Summer 2027",
-      "location": "Cypress, CA",
-      "tier": "Startup",
-      "category": "Aerospace wire harness manufacturing / Process improvement",
-      "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5482256008",
-      "deadline": "",
-      "score": 58,
-      "missing": [
-        "production floor",
-        "time studies",
-        "cost",
-        "quality",
-        "technicians",
-        "production automation"
-      ],
-      "status": "applied",
-      "notes": "Small aerospace wire harness maker in Cypress, CA (in-state). First-ever intern class: own a process improvement project on the production floor. Wants grad 2028 and two prior internships (your two Fortera roles). Greenhouse form."
-    }
-  ],
-  "questions": [
-    {
-      "n": 5,
-      "state": "open",
-      "question": "Which CNC tasks have you done? (Freeform CNC machining internship)",
-      "context": "Answer yes or no on GitHub issue #5: writing CNC programs or CAM, setting up jobs, running a Haas, picking speeds and feeds, working with machinists. I'm holding this job until you answer."
-    }
-  ]
+ "updated": "Dec 21, 2026",
+ "jobs": [
+  {
+   "company": "Applied Materials",
+   "title": "Summer 2027 Mechanical Engineer Intern",
+   "location": "Santa Clara, CA",
+   "tier": "Large",
+   "category": "Design / R&D",
+   "url": "https://careers.appliedmaterials.com/careers/job/790318339811?domain=appliedmaterials.com",
+   "deadline": "2026-12-31",
+   "score": 78,
+   "missing": [
+    "product design",
+    "mechanical systems",
+    "failure analysis",
+    "reliability",
+    "Siemens NX",
+    "Creo",
+    "machine design"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 19 with the tailored resume.",
+   "appliedAt": "2026-12-19"
+  },
+  {
+   "company": "ASML",
+   "title": "Internship - Mechanical Design Engineer",
+   "location": "Wilton, CT",
+   "tier": "Large",
+   "category": "Precision design / Analysis",
+   "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Design-Engineer_J-00356215/apply",
+   "deadline": "",
+   "score": 70,
+   "missing": [
+    "modal",
+    "mechatronics",
+    "precision",
+    "optical",
+    "prototype",
+    "supplier",
+    "system integration",
+    "multidisciplinary"
+   ],
+   "status": "needs_info",
+   "notes": "WORKDAY ACCOUNT NEEDED. Create one if you want this job. Relocation: ASML says US interns 'may be eligible for relocation support, depending on the role and location', so it isn't guaranteed. Your wafer-bow FEA project is directly about lithography wafers.",
+   "appliedAt": null
+  },
+  {
+   "company": "ASML",
+   "title": "Internship - Mechanical Engineer",
+   "location": "Wilton, CT",
+   "tier": "Large",
+   "category": "Mechatronics / Design",
+   "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00358117/apply",
+   "deadline": "",
+   "score": 71,
+   "missing": [
+    "robotics",
+    "mechatronics",
+    "precision mechanics",
+    "opto-mechanics",
+    "suppliers",
+    "system integration",
+    "multidisciplinary"
+   ],
+   "status": "needs_info",
+   "notes": "WORKDAY ACCOUNT NEEDED. Create one if you want this job. Relocation 'may be' offered (ASML's US intern page), not guaranteed. Starts June 2 or 14, 2027. Pay $18-48/hr.",
+   "appliedAt": null
+  },
+  {
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Mechanical and Magnet Engineer (Spring or Summer 2027)",
+   "location": "Devens, MA",
+   "tier": "Mid-size",
+   "category": "Fusion / Design & Build",
+   "url": "https://jobs.lever.co/cfsenergy/2edaad6a-3def-479e-992e-b0c333b9022f",
+   "deadline": "",
+   "score": 74,
+   "missing": [
+    "troubleshooting",
+    "hardware design",
+    "design optimization",
+    "cost reduction",
+    "high voltage"
+   ],
+   "status": "rejected",
+   "notes": "Skipped: posting says interns on site pay for their own housing and transportation (no relocation assistance), which fails your out-of-state rule. Change the status if you want it anyway.",
+   "appliedAt": null
+  },
+  {
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern - Materials Test Engineer (Summer 2027)",
+   "location": "Devens, MA",
+   "tier": "Mid-size",
+   "category": "Materials R&D / Lab",
+   "url": "https://jobs.lever.co/cfsenergy/da8cc185-70d0-4a8e-b484-9866c71b593e",
+   "deadline": "",
+   "score": 71,
+   "missing": [
+    "metallurgy",
+    "furnace",
+    "image",
+    "grain size",
+    "safety",
+    "high voltage"
+   ],
+   "status": "rejected",
+   "notes": "Skipped: no relocation assistance (interns pay their own housing and transportation).",
+   "appliedAt": null
+  },
+  {
+   "company": "Intuitive",
+   "title": "Mechanical Engineering Intern (Summer 2027)",
+   "location": "Sunnyvale, CA",
+   "tier": "Large",
+   "category": "Medical robotics / Design",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000147091674-mechanical-engineering-intern?oga=true",
+   "deadline": "",
+   "score": 72,
+   "missing": [
+    "injection molding",
+    "mechatronics",
+    "test fixtures",
+    "medical device",
+    "surgical",
+    "robotics",
+    "cross-team"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "KLA",
+   "title": "Mechanical Engineering Internship (FaST group)",
+   "location": "Milpitas, CA",
+   "tier": "Large",
+   "category": "Semiconductor / Design & Test",
+   "url": "https://www.interndock.com/internships/kla/mechanical-engineering-internship-c7d6e6be-ac1b-48a3-9161-956571f18ed1",
+   "deadline": "",
+   "score": 73,
+   "missing": [
+    "design hardware",
+    "semiconductor",
+    "metrology",
+    "prototype"
+   ],
+   "status": "needs_info",
+   "notes": "WORKDAY ACCOUNT NEEDED (KLA uses Workday). Local to you, Milpitas.",
+   "appliedAt": null
+  },
+  {
+   "company": "Reliable Robotics",
+   "title": "Hardware Test Engineering Intern (Summer 2027)",
+   "location": "Mountain View, CA",
+   "tier": "Startup",
+   "category": "Aviation / Test",
+   "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
+   "deadline": "",
+   "score": 64,
+   "missing": [
+    "test stands",
+    "automated",
+    "mechanisms",
+    "requirements",
+    "production"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 19 with the tailored resume.",
+   "appliedAt": "2026-12-19"
+  },
+  {
+   "company": "Simbe Robotics",
+   "title": "Hardware / Mechanical Engineering Intern (Spring & Summer 2027)",
+   "location": "Burlingame, CA",
+   "tier": "Startup",
+   "category": "Robotics / Hands-on",
+   "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
+   "deadline": "",
+   "score": 97,
+   "missing": [
+    "robot"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 19 with the tailored resume.",
+   "appliedAt": "2026-12-19"
+  },
+  {
+   "company": "Zoox",
+   "title": "Hardware Engineer Intern, Vehicle Systems (Summer 2027)",
+   "location": "Foster City, CA",
+   "tier": "Large",
+   "category": "Automotive / Validation",
+   "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+   "deadline": "",
+   "score": 63,
+   "missing": [
+    "failures",
+    "diagnostic",
+    "quality",
+    "reliability",
+    "supplier",
+    "APQP",
+    "PPAP"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Pacific Fusion",
+   "title": "Summer 2027 Mechanical Engineering, Precision Positioning and Alignment Internship",
+   "location": "San Leandro, CA",
+   "tier": "Startup",
+   "category": "Fusion / Precision design",
+   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009",
+   "deadline": "",
+   "score": 73,
+   "missing": [
+    "precision",
+    "alignment",
+    "metrology",
+    "requirements",
+    "rapid prototyping",
+    "optics",
+    "vibrations",
+    "robotics"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Lightmatter",
+   "title": "Packaging Mechanical Design Internship - Summer 2027",
+   "location": "Mountain View, CA",
+   "tier": "Startup",
+   "category": "Photonics / Design automation",
+   "url": "https://job-boards.greenhouse.io/lightmatter/jobs/5479684008",
+   "deadline": "",
+   "score": 67,
+   "missing": [
+    "manufacturing processes",
+    "strength of materials",
+    "data processing",
+    "Creo",
+    "precision",
+    "microelectronics",
+    "packaging",
+    "optical"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Peak Energy",
+   "title": "Mechanical Design Intern (Summer 2027)",
+   "location": "Burlingame, CA",
+   "tier": "Startup",
+   "category": "Energy storage / Hands-on design",
+   "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5317339007",
+   "deadline": "",
+   "score": 61,
+   "missing": [
+    "assembly",
+    "plastic",
+    "high current",
+    "harness",
+    "mass production",
+    "electrical",
+    "CFD",
+    "Siemens NX",
+    "CATIA"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Muon Space",
+   "title": "Environmental Test Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "tier": "Startup",
+   "category": "Spacecraft / Test",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256286007",
+   "deadline": "",
+   "score": 56,
+   "missing": [
+    "environmental testing",
+    "vibration",
+    "qualification",
+    "troubleshooting",
+    "data acquisition",
+    "automation",
+    "scripting",
+    "reports",
+    "first-principles",
+    "hardware",
+    "LabVIEW",
+    "strain gauge"
+   ],
+   "status": "rejected",
+   "notes": "Posting closed before applying."
+  },
+  {
+   "company": "Astranis",
+   "title": "Assembly, Integration, and Test Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "tier": "Startup",
+   "category": "Satellites / Design-build-test",
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704761006",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "control",
+    "composite",
+    "procure",
+    "assemble",
+    "integrate",
+    "build procedures"
+   ],
+   "status": "tailored",
+   "notes": "Satellite startup in SF. Hands-on satellite assembly and test. Greenhouse form."
+  },
+  {
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern, Mechanical Engineer, Summer 2027",
+   "location": "Milpitas, CA",
+   "tier": "Mid-size",
+   "category": "Fusion / Design-build-test",
+   "url": "https://jobs.lever.co/cfsenergy/9690a768-362f-4df8-86a1-554b896cbc76",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "engineering analysis",
+    "fabrication",
+    "prototyping",
+    "organizational",
+    "high voltage",
+    "safety"
+   ],
+   "status": "rejected",
+   "notes": "Posting was taken down. Remaining CFS internships are in Massachusetts with no relocation help, so skipped."
+  },
+  {
+   "company": "Pivotal",
+   "title": "Internship, Mechanical Engineering (Summer 2027)",
+   "location": "Palo Alto, CA",
+   "tier": "Startup",
+   "category": "eVTOL aircraft / Design",
+   "url": "https://jobs.lever.co/pivotal/b7f01112-1ca4-47c4-bd34-c291206bd506",
+   "deadline": "",
+   "score": 77,
+   "missing": [
+    "mechanical design",
+    "3D modeling",
+    "CATIA",
+    "integration",
+    "engineering changes"
+   ],
+   "status": "applied",
+   "notes": "Applied Dec 21 with the tailored resume.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Hermeus",
+   "title": "Mechanical Engineering Intern - Spring/Summer 2027",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Hypersonic aircraft / Structures",
+   "url": "https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60",
+   "deadline": "",
+   "score": 74,
+   "missing": [
+    "thermal analysis",
+    "cost",
+    "supply chain",
+    "hydraulics",
+    "propulsion"
+   ],
+   "status": "rejected",
+   "notes": "Closed: posting changed to Fall 2027 only. Replaced by the Hermeus Structures internship."
+  },
+  {
+   "company": "Lawrence Livermore National Laboratory",
+   "title": "Materials Engineering Division (MED) Undergraduate Intern - Summer 2027",
+   "location": "Livermore, CA",
+   "tier": "National lab",
+   "category": "Materials research",
+   "url": "https://jobs.smartrecruiters.com/LLNL/3743990015127766-materials-engineering-division-med-undergraduate-intern-summer-2027",
+   "deadline": "",
+   "score": 85,
+   "missing": [
+    "materials science",
+    "teamwork",
+    "seminars"
+   ],
+   "status": "applied",
+   "notes": "Research role at a national lab, matches your nanoindentation + LAMMPS research and Fortera materials work. $23-32/hr. No US citizenship required. SmartRecruiters form.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Pacific Fusion",
+   "title": "Summer 2027 Structures & Tooling Engineering Internship",
+   "location": "San Leandro, CA",
+   "tier": "Startup",
+   "category": "Fusion / Structural analysis",
+   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
+   "deadline": "",
+   "score": 63,
+   "missing": [
+    "strain",
+    "displacement",
+    "fatigue",
+    "alignment",
+    "prototypes",
+    "test stands"
+   ],
+   "status": "applied",
+   "notes": "Fusion startup, San Leandro. Structures and tooling: hand calcs + FEA, fixtures. Greenhouse form, so you attach the PDF."
+  },
+  {
+   "company": "Kairos Power",
+   "title": "Mechanical and Manufacturing Engineering Internship - Summer 2027",
+   "location": "Alameda, CA",
+   "tier": "Mid-size",
+   "category": "Advanced nuclear / Design-test-manufacturing",
+   "url": "https://job-boards.greenhouse.io/kairospower/jobs/6123676004",
+   "deadline": "",
+   "score": 52,
+   "missing": [
+    "technical reports",
+    "troubleshooting",
+    "fabrication",
+    "assembly",
+    "prototypes",
+    "reliability"
+   ],
+   "status": "applied",
+   "notes": "Advanced nuclear company in Alameda. Design, test and manufacturing rotations, hands-on. Greenhouse form."
+  },
+  {
+   "company": "Kairos Power",
+   "title": "Chemical and Materials Engineering Internship - Summer 2027",
+   "location": "Alameda, CA",
+   "tier": "Mid-size",
+   "category": "Advanced nuclear / Materials test",
+   "url": "https://job-boards.greenhouse.io/kairospower/jobs/6122803004",
+   "deadline": "",
+   "score": 71,
+   "missing": [
+    "laboratory",
+    "experimental design",
+    "data collection",
+    "troubleshooting",
+    "technical reviews"
+   ],
+   "status": "applied",
+   "notes": "Kairos Power materials testing role in Alameda. Matches your XRD/SEM/nanoindentation work. Greenhouse form."
+  },
+  {
+   "company": "Muon Space",
+   "title": "Thermal Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "tier": "Startup",
+   "category": "Spacecraft / Thermal",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5253474007",
+   "deadline": "",
+   "score": 82,
+   "missing": [
+    "characterize",
+    "numerical",
+    "Thermal Desktop"
+   ],
+   "status": "applied",
+   "notes": "Satellite startup, San Jose. Thermal analysis and thermal vacuum test. Greenhouse form."
+  },
+  {
+   "company": "Freeform",
+   "title": "Mechanical Engineering Intern (Summer 2027)",
+   "location": "Hawthorne, CA",
+   "tier": "Startup",
+   "category": "Metal 3D printing / Design-build",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
+   "deadline": "",
+   "score": 84,
+   "missing": [
+    "prototyping",
+    "reliability",
+    "ownership"
+   ],
+   "status": "applied",
+   "notes": "Metal 3D printing startup, Hawthorne (in-state). Machine design and hardware build. Greenhouse form."
+  },
+  {
+   "company": "Verkada",
+   "title": "Product Design Mechanical Engineer (Summer Co-op)",
+   "location": "San Mateo, CA",
+   "tier": "Mid-size",
+   "category": "Consumer/IoT hardware / Product design",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+   "deadline": "",
+   "score": 74,
+   "missing": [
+    "mechanical design",
+    "mass production",
+    "vendor",
+    "inspection",
+    "sealing"
+   ],
+   "status": "applied",
+   "notes": "Security hardware company, San Mateo co-op. Product design: enclosures, DFM, test. Greenhouse form."
+  },
+  {
+   "company": "Hermeus",
+   "title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Hypersonic aircraft / Structures",
+   "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
+   "deadline": "",
+   "score": 76,
+   "missing": [
+    "flight",
+    "part count",
+    "assembly",
+    "build processes",
+    "Siemens NX",
+    "leadership"
+   ],
+   "status": "applied",
+   "notes": "Hypersonic aircraft startup, LA. Structures internship. US person required (you qualify). Lever form.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "CesiumAstro",
+   "title": "Summer 2027 - Mechanical Engineering Internship",
+   "location": "El Segundo, CA",
+   "tier": "Startup",
+   "category": "Space comms hardware / Structures & thermal",
+   "url": "https://jobs.lever.co/CesiumAstro/6bbaaee4-2d16-4fcf-89ba-f6791960a099",
+   "deadline": "",
+   "score": 78,
+   "missing": [
+    "packaging",
+    "mechanisms",
+    "ANSYS",
+    "composite"
+   ],
+   "status": "applied",
+   "notes": "Phased-array satellite hardware, El Segundo. US person required (you qualify). Lever form."
+  },
+  {
+   "company": "Pivotal",
+   "title": "Internship, Flight Test Engineer (Summer 2027)",
+   "location": "Palo Alto, CA",
+   "tier": "Startup",
+   "category": "eVTOL aircraft / Flight test",
+   "url": "https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b",
+   "deadline": "",
+   "score": 78,
+   "missing": [
+    "flight test",
+    "post-flight analysis",
+    "hardware-in-loop",
+    "organization"
+   ],
+   "status": "applied",
+   "notes": "Electric aircraft startup, Palo Alto. Flight test internship. US citizen/PR required (you qualify). Lever form.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Hermeus",
+   "title": "Manufacturing Engineering Intern - Summer/Fall 2027",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Hypersonic aircraft / Manufacturing",
+   "url": "https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "flight hardware",
+    "non-conformances",
+    "technicians",
+    "floor layouts",
+    "capacity",
+    "time studies"
+   ],
+   "status": "applied",
+   "notes": "Hypersonic aircraft startup, LA (in-state). Manufacturing engineering: tooling, DFM feedback, build procedures, hands-on with technicians. US person required (you qualify). Lever form.",
+   "appliedAt": "2026-12-21"
+  },
+  {
+   "company": "Arc Boats",
+   "title": "Mechanical Engineering Intern - Powertrain",
+   "location": "Torrance, CA",
+   "tier": "Startup",
+   "category": "Electric boats / Powertrain hardware",
+   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008",
+   "deadline": "",
+   "score": 84,
+   "missing": [
+    "specifications",
+    "Simulink",
+    "time management",
+    "ownership"
+   ],
+   "status": "applied",
+   "notes": "Electric boat startup in Torrance (in-state). Powertrain hardware: design, prototype, test. Asks for Formula SAE, FEA, CNC and sheet metal. June 14 to Aug 20. Greenhouse form."
+  },
+  {
+   "company": "Inversion Space",
+   "title": "Mechanical Engineer - Summer Internship 2027",
+   "location": "Playa Vista, CA",
+   "tier": "Startup",
+   "category": "Reentry spacecraft / Mechanical design-build-test",
+   "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4743740005",
+   "deadline": "",
+   "score": 67,
+   "missing": [
+    "mechanisms",
+    "test equipment",
+    "vibration",
+    "assembly procedures",
+    "technicians",
+    "troubleshoot"
+   ],
+   "status": "applied",
+   "notes": "Reentry spacecraft startup, Playa Vista (in-state). Hands-on mechanical design, analysis, build and test. Greenhouse form."
+  },
+  {
+   "company": "Astranis",
+   "title": "Propulsion Test Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "tier": "Startup",
+   "category": "Satellites / Propulsion test",
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4705640006",
+   "deadline": "",
+   "score": 73,
+   "missing": [
+    "qualify",
+    "trade studies",
+    "requirements",
+    "propulsion",
+    "ERP",
+    "aerospace"
+   ],
+   "status": "applied",
+   "notes": "Satellite startup in SF. Propulsion test: design and build test equipment, write test plans, run tests. US citizen required (you qualify). $29/hr. Greenhouse form."
+  },
+  {
+   "company": "Muon Space",
+   "title": "Spacecraft Test Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "tier": "Startup",
+   "category": "Satellites / Assembly, integration and test",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
+   "deadline": "",
+   "score": 56,
+   "missing": [
+    "test processes",
+    "thermal vacuum",
+    "vibration",
+    "functional testing",
+    "test stations",
+    "automation"
+   ],
+   "status": "applied",
+   "notes": "Satellite startup, San Jose. Spacecraft test: test procedures, environmental tests (thermal vacuum, vibration), data analysis. Lists Formula SAE as a plus. $40/hr. Greenhouse form."
+  },
+  {
+   "company": "Freeform",
+   "title": "Manufacturing Engineering Intern, CNC Machining (Summer 2027)",
+   "location": "Los Angeles, CA",
+   "tier": "Startup",
+   "category": "Metal 3D printing / CNC machining",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003",
+   "deadline": "",
+   "score": 44,
+   "missing": [
+    "multi-axis",
+    "Haas",
+    "setup",
+    "cutting tools",
+    "speeds",
+    "feeds"
+   ],
+   "status": "needs_info",
+   "notes": "Hands-on CNC programming and setup role in LA. Waiting on your CNC answers (issue #5). Greenhouse form."
+  },
+  {
+   "company": "Varda Space Industries",
+   "title": "Manufacturing Engineering Internship - Summer 2027",
+   "location": "El Segundo, CA",
+   "tier": "Startup",
+   "category": "Reentry capsules / Manufacturing",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
+   "deadline": "",
+   "score": 67,
+   "missing": [
+    "factory",
+    "production operations",
+    "project teams",
+    "manufacturing processes",
+    "statics",
+    "LabVIEW"
+   ],
+   "status": "applied",
+   "notes": "Space capsule startup, El Segundo (in-state). Manufacturing: production tooling, DFM, factory layout, hands-on builds. Asks for FSAE-type project ownership. $33/hr plus housing. Greenhouse form."
+  },
+  {
+   "company": "Senra Systems",
+   "title": "Emerging Talent - Manufacturing Engineering Intern Summer 2027",
+   "location": "Cypress, CA",
+   "tier": "Startup",
+   "category": "Aerospace wire harness manufacturing / Process improvement",
+   "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5482256008",
+   "deadline": "",
+   "score": 58,
+   "missing": [
+    "production floor",
+    "time studies",
+    "cost",
+    "quality",
+    "technicians",
+    "production automation"
+   ],
+   "status": "applied",
+   "notes": "Small aerospace wire harness maker in Cypress, CA (in-state). First-ever intern class: own a process improvement project on the production floor. Wants grad 2028 and two prior internships (your two Fortera roles). Greenhouse form."
+  },
+  {
+   "company": "Kodiak AI",
+   "title": "Hardware Internships - General Application",
+   "location": "Mountain View, CA",
+   "tier": "Mid-size",
+   "category": "Autonomous trucks / Vehicle hardware",
+   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+   "deadline": "",
+   "score": 70,
+   "missing": [
+    "trucks",
+    "autonomous",
+    "deploy",
+    "technicians",
+    "ownership",
+    "field"
+   ],
+   "status": "tailored",
+   "notes": "Autonomous truck company, Mountain View. General hardware internship application: build, test and maintain truck hardware. No references, no account. Greenhouse form."
+  }
+ ],
+ "questions": [
+  {
+   "n": 5,
+   "state": "open",
+   "question": "Which CNC tasks have you done? (Freeform CNC machining internship)",
+   "context": "Answer yes or no on GitHub issue #5: writing CNC programs or CAM, setting up jobs, running a Haas, picking speeds and feeds, working with machinists. I'm holding this job until you answer."
+  }
+ ]
 }
