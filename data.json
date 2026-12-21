@@ -587,6 +587,24 @@
    ],
    "status": "tailored",
    "notes": "Hypersonic aircraft startup, LA (in-state). Manufacturing engineering: tooling, DFM feedback, build procedures, hands-on with technicians. US person required (you qualify). Lever form."
+  },
+  {
+   "company": "Arc Boats",
+   "title": "Mechanical Engineering Intern - Powertrain",
+   "location": "Torrance, CA",
+   "tier": "Startup",
+   "category": "Electric boats / Powertrain hardware",
+   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008",
+   "deadline": "",
+   "score": 84,
+   "missing": [
+    "specifications",
+    "Simulink",
+    "time management",
+    "ownership"
+   ],
+   "status": "tailored",
+   "notes": "Electric boat startup in Torrance (in-state). Powertrain hardware: design, prototype, test. Asks for Formula SAE, FEA, CNC and sheet metal. June 14 to Aug 20. Greenhouse form."
   }
  ],
  "questions": []
