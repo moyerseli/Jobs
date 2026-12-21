@@ -709,6 +709,26 @@
    ],
    "status": "tailored",
    "notes": "Space capsule startup, El Segundo (in-state). Manufacturing: production tooling, DFM, factory layout, hands-on builds. Asks for FSAE-type project ownership. $33/hr plus housing. Greenhouse form."
+  },
+  {
+   "company": "Senra Systems",
+   "title": "Emerging Talent - Manufacturing Engineering Intern Summer 2027",
+   "location": "Cypress, CA",
+   "tier": "Startup",
+   "category": "Aerospace wire harness manufacturing / Process improvement",
+   "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5482256008",
+   "deadline": "",
+   "score": 58,
+   "missing": [
+    "production floor",
+    "time studies",
+    "cost",
+    "quality",
+    "technicians",
+    "production automation"
+   ],
+   "status": "tailored",
+   "notes": "Small aerospace wire harness maker in Cypress, CA (in-state). First-ever intern class: own a process improvement project on the production floor. Wants grad 2028 and two prior internships (your two Fortera roles). Greenhouse form."
   }
  ],
  "questions": [
