@@ -1,5 +1,5 @@
 {
- "updated": "Dec 21, 2026, 10:35 AM",
+ "updated": "Dec 21, 2026",
  "jobs": [
   {
    "company": "Applied Materials",
@@ -323,6 +323,26 @@
    ],
    "status": "needs_info",
    "notes": "Satellite startup in SF. Design-build-test brackets and mechanisms. Requires US citizen or green card (export rules). $29/hr. Greenhouse, no account."
+  },
+  {
+   "company": "Commonwealth Fusion Systems",
+   "title": "Intern, Mechanical Engineer, Summer 2027",
+   "location": "Milpitas, CA",
+   "tier": "Mid-size",
+   "category": "Fusion / Design-build-test",
+   "url": "https://jobs.lever.co/cfsenergy/9690a768-362f-4df8-86a1-554b896cbc76",
+   "deadline": "",
+   "score": 68,
+   "missing": [
+    "engineering analysis",
+    "fabrication",
+    "prototyping",
+    "organizational",
+    "high voltage",
+    "safety"
+   ],
+   "status": "tailored",
+   "notes": "Local CFS site in Milpitas (the Massachusetts ones were skipped for relocation). Asks for Formula SAE, hands-on assembly, machining, 3D printing. Lever form."
   }
  ],
  "questions": []
