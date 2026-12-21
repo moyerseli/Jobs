@@ -605,6 +605,26 @@
    ],
    "status": "tailored",
    "notes": "Electric boat startup in Torrance (in-state). Powertrain hardware: design, prototype, test. Asks for Formula SAE, FEA, CNC and sheet metal. June 14 to Aug 20. Greenhouse form."
+  },
+  {
+   "company": "Inversion Space",
+   "title": "Mechanical Engineer - Summer Internship 2027",
+   "location": "Playa Vista, CA",
+   "tier": "Startup",
+   "category": "Reentry spacecraft / Mechanical design-build-test",
+   "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4743740005",
+   "deadline": "",
+   "score": 67,
+   "missing": [
+    "mechanisms",
+    "test equipment",
+    "vibration",
+    "assembly procedures",
+    "technicians",
+    "troubleshoot"
+   ],
+   "status": "tailored",
+   "notes": "Reentry spacecraft startup, Playa Vista (in-state). Hands-on mechanical design, analysis, build and test. Greenhouse form."
   }
  ],
  "questions": []
